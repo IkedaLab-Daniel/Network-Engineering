@@ -1,3 +1,32 @@
+## 2.2.13: Configure Point-to-Point OSPF
+
+### Enter OSPF, Configure OSPF router id
+```cmd
+Router(config)# router ospf [process-id]
+Router(config-router)# router-id [rid]
+```
+
+### Configure Networks for OSPF Routing
+#### Using Network IP and Wildcard
+```
+Router(config)# router ospf [process-id]
+Router(config-router)# network network-address wildcard-mask area area-id
+```
+
+#### Using interface's IP Address and quad 0
+> g0/0/0 ip address = 192.168.20.1
+```
+Router(config-router)# network 192.168.20.1 0.0.0.0 area area-id
+```
+
+#### Using router interfaces
+```
+R3(config)# interface GigabitEthernet0/0/0
+R3(config-if)# ip ospf 10 area 0
+```
+
+---
+
 ### Configure a default route on Router
 ```cmd
 R2(config)# ip route 0.0.0.0 0.0.0.0 Serial0/1/0
