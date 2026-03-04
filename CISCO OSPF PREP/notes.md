@@ -25,6 +25,29 @@ R3(config)# interface GigabitEthernet0/0/0
 R3(config-if)# ip ospf 10 area 0
 ```
 
+### Configure Passive Interfaces
+```
+Router(config)# router ospf [process-id]
+Router(config-router)# passive-interface g0/0/0
+```
+
+---
+
+## Modify Single Area OSPFv2
+
+### Adjust the hello and dead timers
+```
+R1(config)# interface s0/0/0
+R1(config-if)# ip ospf hello-interval 15
+R1(config-if)# ip ospf dead-interval 60
+```
+
+### Adjust the bandwidth setting 
+```
+R1(config)# interface s0/0/0
+R1(config-if)# bandwidth 64
+```
+
 ---
 
 ### Configure a default route on Router
