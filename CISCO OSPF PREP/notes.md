@@ -65,3 +65,35 @@ R2(config-router)# default-information originate
 ```
 R1> show ip route
 ```
+---
+
+## Troubleshoot:
+
+### Find OSPF ID
+```
+show ip protocols
+```
+
+### Find Area ID
+```
+show ip ospf interface
+```
+
+### Others
+```
+show ip interface brief
+
+show ip route
+
+show ip route ospf
+
+show ip ospf neighbor
+
+show ip protocols
+
+show ip ospf
+
+show ip ospf interface
+
+
+```
